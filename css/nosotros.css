@@ -1,0 +1,210 @@
+@import url('https://fonts.googleapis.com/css2?family=Luxurious+Script&family=Markazi+Text:wght@400..700&display=swap');
+
+
+main {
+    padding: 2rem 0;
+}
+        
+main h2 {
+    font-family: "Luxurious Script", cursive;
+    font-size: 3.5rem;
+    color: #c93737;
+    text-align: center;
+    margin-bottom: 2rem;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+}
+        
+.intro {
+    text-align: center;
+    font-size: 1.4rem;
+    margin-bottom: 3rem;
+    padding: 0 1rem;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+        
+.timeline {
+    position: relative;
+    max-width: 1000px;
+    margin: 3rem auto;
+    padding: 1rem;
+}
+        
+.timeline::after {
+    content: '';
+    position: absolute;
+    width: 6px;
+    background-color: #d44d4d;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    margin-left: -3px;
+    border-radius: 10px;
+}
+        
+.timeline-item {
+    padding: 10px 40px;
+    position: relative;
+    width: 50%;
+    background-color: inherit;
+}
+        
+.timeline-item::after {
+    content: '';
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    background-color: white;
+    border: 4px solid #c93737;
+    top: 15px;
+    border-radius: 50%;
+    z-index: 1;
+}
+        
+.left {
+    left: 0;
+}
+        
+.right {
+    left: 50%;
+}
+
+.left::after {
+    right: -13px;
+}
+
+.right::after {
+    left: -13px;
+}
+        
+.timeline-content {
+    padding: 20px;
+    background-color: white;
+    position: relative;
+    border-radius: 6px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.timeline-content:hover {
+    transform: translateY(-5px);
+}
+
+.timeline-content h3 {
+    color: #c93737;
+    margin-bottom: 1rem;
+}
+
+.photo-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    margin: 3rem 0;
+}
+
+.photo-item {
+    flex: 1 1 300px;
+    max-width: 400px;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.photo-item:hover {
+    transform: scale(1.03);
+}
+
+.photo-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.photo-caption {
+    padding: 1.5rem;
+    font-size: 1.2rem;
+}
+
+.legacy {
+    background-color: white;
+    padding: 3rem;
+    border-radius: 10px;
+    margin: 3rem 0;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.legacy h3 {
+    color: #c93737;
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+}
+
+.legacy-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.legacy-item {
+    flex: 1 1 300px;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+.legacy-item i {
+    font-size: 3rem;
+    color: #c93737;
+    margin-bottom: 1rem;
+}
+
+.testimonials {
+    background-color: #f8d7da;
+    padding: 3rem;
+    border-radius: 10px;
+    margin: 3rem 0;
+}
+
+.testimonials h3 {
+    color: #c93737;
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+}
+
+.testimonial {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    margin: 1.5rem 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+.testimonial::before {
+    content: '"';
+    font-size: 5rem;
+    color: #c93737;
+    opacity: 0.2;
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    font-family: serif;
+}
+
+.testimonial p {
+    font-style: italic;
+    margin-bottom: 1rem;
+}
+
+.testimonial .author {
+    font-weight: bold;
+    text-align: right;
+    color: #c93737;
+}

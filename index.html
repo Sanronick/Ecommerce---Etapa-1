@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/inicio.css">
+    <link rel="shortcut icon" href="img/Logo-removebg-preview.png" type="image/x-icon">
+    <title>ECommerce - Inicio</title>
+</head>
+<body>
+    <header>
+        <div id="logo">
+            <h1>Ivonne</h1>
+            <img src="img/Logo.jpg" alt="Logo Ivonne">
+        </div>
+        <div id="boton-carrito"><img src="https://cdn-icons-png.flaticon.com/128/3144/3144456.png" alt="carrito" height="50"></div>
+        <span></span>
+        
+        <div id="barra-busqueda">
+            <h3>La más grande organización de perfumerias en sud america</h3>
+            <form action="">
+                
+                <input type="text" placeholder="Buscar...">
+                <input type="submit" value="Buscar">
+            </form>
+        </div>
+    </header>
+    <nav>
+        <span>MENU</span>
+        <ul class="menu">
+            <li><a href="#">Inicio</a></li>
+            <li><a href="./alta.html">Alta</a></li>
+            <li><a href="./carrito.html">Carrito</a></li>
+            <li><a href="./contacto.html">Contacto</a></li>
+            <li><a href="./nosotros.html">Nosotros</a></li>
+            <li><a href="./otra.html">Otra</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section class="section-cards">
+            <div class="section-cards-header">
+                <h1>Listado de Productos</h1>
+            </div>
+            <div class="section-cards-body"></div>
+        </section>
+        
+    </main>
+    <footer>
+        <h2>Perfumerias Ivonne</h2>
+        <p>Somos una empresa lider en cosmetica y perfumeria lider en Argentina y Sud America</p>
+        <p>Seguinos en nuestras redes sociales</p>
+        <div class="redes">
+
+            <img src="https://cdn-icons-png.flaticon.com/128/174/174855.png" alt="instagram">
+            <img src="https://cdn-icons-png.flaticon.com/128/174/174848.png" alt="facebook">
+            <img src="https://cdn-icons-png.flaticon.com/128/174/174876.png" alt="twitter">
+        </div>
+
+
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/productos.js"></script>
+    <script src="js/cards_productos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/handlebars.js/4.7.8/handlebars.min.js" integrity="sha512-E1dSFxg+wsfJ4HKjutk/WaCzK7S2wv1POn1RRPGh8ZK+ag9l244Vqxji3r6wgz9YBf6+vhQEYJZpSjqWFPg9gg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script type="text/x-handlebars-template" id="plantilla-cards-perfumes">
+
+        {{#if productos.length}}
+
+            {{#each productos}}
+
+            <section>
+                <h3>{{nombre}}</h3>
+                <img src="{{foto}}" alt="foto de {{nombre}} {{marca}}">
+                <p><b>Precio: </b>${{precio}}</p>
+                <p><b>Stock: </b>{{stock}}</p>
+                <p><b>Marca: </b>{{marca}}</p>
+                <p><b>Categoria: </b>{{categoria}}</p>
+                <p><b>Contenido: </b>{{contenido}}</p>
+                <p><b>Detalles: </b>{{detalles}}</p>
+                <br>
+                <p><b style="color: gold;">Envio: </b>{{#if envio}} SI {{else}} NO {{/if}}</p>
+                <button>COMPRAR</button>
+            </section>
+
+            {{/each}}
+        {{else}}
+            <h2>No se encontraron productos para mostrar</h2>
+        {{/if}}
+
+
+
+            
+    </script>
+
+    
+</body>
+</html>

@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Luxurious+Script&family=Markazi+Text:wght@400..700&display=swap');
+*{
+    font-family: "Markazi Text", serif;
+    box-sizing: border-box;
+}
+
+fieldset{
+    border:2px solid red;
+    color: red;
+    font-size: 1.5em;
+    width: 80%;
+    margin: 30px auto;
+    border-radius: 15px;
+    background-color: rgb(244, 222, 222);
+    text-align: center;
+}
+
+fieldset form label{
+    text-transform: uppercase;
+    margin:5px 20px 10px 0;
+}
+
+fieldset form input{
+    border-radius: 25px;
+    padding: 5px;
+    align-items: center;
+}
+
+fieldset form input:focus{
+    background-color: pink;
+    font-size: 0.7em;
+    font-style: italic;
+}
+
+fieldset form select {
+    font-size: 0.7em;
+    border-radius: 25px;
+}
+
+
+
+form input[type="checkbox"]{
+    accent-color: crimson;
+}
+
+form button{
+    font-size: 1.2em;
+    margin-top: 15px;
+    background-color: pink;
+    color: crimson;
+    border-radius: 10px;
+}
+
+
+th,td{
+    border: 1px solid crimson;
+    text-align: center;
+    text-transform: capitalize;
+    width: 80px;
+    height: 30px;
+    padding: 10px;
+    font-size: 1.3em;
+}
+
+th{
+    background-color: pink;
+
+}
+
+table{
+    border-collapse: collapse;
+    margin:  5px auto;
+}
+
+table img{
+    width: 100%;
+}
+
+main h2{
+    font-family: "Luxurious Script", cursive;
+    font-size: 3em;
+    color: red;
+    text-align: center;
+}
+@media (max-width: 768px){
+    
+
+    th,td{
+        padding: 0;
+        font-size: 0.6em;
+        
+    }
+}
+
+
+@media (max-width: 425px){
+   
+    fieldset{
+        width: 100%;
+    }
+
+    th,td{
+        font-size:0.5em ;
+    }
+
+
+    
+}
